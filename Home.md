@@ -21,6 +21,6 @@ Try using different syntax
 ##My Fav Song
 <div align="left">
 	<a href="https://www.youtube.com/watch?v=uvi5_rLsAXk">
-		<img src="img.youtube.com/vi/uvi5_rLsAXk/0.jpg" style="width:100%;">
+		<img src="https://img.youtube.com/vi/uvi5_rLsAXk/0.jpg" style="width:100%;">
 	</a>
 </div>
