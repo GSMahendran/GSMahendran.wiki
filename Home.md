@@ -18,7 +18,7 @@ Try using different syntax
 ## Bird Picture
 ![It's a Falcon](https://github.com/GSMahendran/GSMahendran/blob/main/Capture.PNG)
 
-##My Fav Song
+## My Fav Song
 <div align="left">
 	<a href="https://www.youtube.com/watch?v=uvi5_rLsAXk">
 		<img src="https://img.youtube.com/vi/uvi5_rLsAXk/0.jpg" style="width:100%;">
