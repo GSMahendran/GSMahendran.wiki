@@ -3,6 +3,7 @@
 2. [How](#how)
 3. [Schedule](#scheule)
 4. [Bird](#bird-picture)
+5. [My Fav Song](#my-fav-song)
 
 # Let's Get Started
 Learn to write in GutHub Wiki Page
