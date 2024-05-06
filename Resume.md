@@ -23,7 +23,6 @@ Dynamic and detail-oriented Project Management Specialist with extensive experie
 # Personal Details
 | Contact| Description| 
 --- | --- 
-| Picture| <img src="https://github.com/GSMahendran/GSMahendran/blob/main/Mahendran%20GS.jpg" alt="GS Mahendran" style="width: 01%; height: auto;"/>|
 | Picture| ![Mahendran](https://github.com/GSMahendran/GSMahendran/blob/main/Mahendran%20GS.jpg)|
 | E-mail| mahendran_sv@yahoo.co.in|
 | Mobile| +91 9538345818|
