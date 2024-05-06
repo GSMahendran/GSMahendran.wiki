@@ -2,12 +2,12 @@
 1. [Summary](#Summary)
 2. [Personal Details](#personal-details)
 3. [Employment](#employment)
-4. [Education](#education)
-5. [Certification](#Certification)
-6. [Professional Experience](#professional-experience)
-7. [Courses](#courses)
-8. [Achievements](#achievements)
-9. [Tools](#tools)
+4. [Tools](#tools)
+5. [Education](#education)
+6. [Certification](#Certification)
+7. [Professional Experience](#professional-experience)
+8. [Courses](#courses)
+9. [Achievements](#achievements)
 10. [Skills](#skills)
 
 
@@ -15,39 +15,45 @@
 Dynamic and detail-oriented Project Management Specialist with extensive experience in content management methodologies. Dedicated to driving project success through effective leadership, collaboration with diverse stakeholders, and meticulous attention to detail. Seeking to leverage expertise in project management to lead impactful documentation initiatives.
 
 # Personal Details
-* E-mail:mahendran_sv@yahoo.co.in
-* Mobile:+91 9538345818
-* Address:A7-401, Akshaya Adair, Kazhipattur, OMR, Chennai - 603103
-* Profile:[LinkedIn](https://www.linkedin.com/in/gs-mahendran-pmp%C2%AE-5389b429/)
-
-# Personal Details
+![Mahendran](https://github.com/GSMahendran/GSMahendran/blob/main/Mahendran%20GS%20(1).jpg)
 | Contact| Description| 
 --- | --- 
-| Picture| ![Mahendran](https://github.com/GSMahendran/GSMahendran/blob/main/Mahendran%20GS.jpg)|
 | E-mail| mahendran_sv@yahoo.co.in|
 | Mobile| +91 9538345818|
 | Address| A7-401, Akshaya Adair, Kazhipattur, OMR, Chennai - 603103|
 | Profile| [LinkedIn](https://www.linkedin.com/in/gs-mahendran-pmp%C2%AE-5389b429/)|
 
 # Employment
-## Documentation Manager (Nov 2021 - Present)
-### HCL Technologies Ltd, Chennai
+### Documentation Manager (Nov 2021 - Present)
+#### HCL Technologies Ltd, Chennai
 * Bringing over two years of experience as a Technical Publications Manager for the Production Print machines, I adeptly plan, schedule, and prioritize the development of clear, concise, and effective documentation to meet customer requirements through seamless cross-functional collaboration.
 * Leveraging a hands-on approach, I worked closely with technical writers, Localization team and editors to articulate intricate details of technology and products, ensuring clear and comprehensive documentation.
 * Furthermore, I undertook the responsibility of establishing and managing a thorough calendar plan for the HCL Content Development Team. This plan encompasses deliverable statuses, schedules, budgets, On-Time Delivery (OTD), Right-First-Time (RFT) performance, as well as standard efforts per role/deliverable, productivity, translation details, and other pertinent aspects.
 * Served as Project Manager for a time-sensitive project spanning six months, facilitating seamless collaboration between the Authoring Team, Software Team, and Xerox IT Team to ensure a smooth transition from Windchill Version 11 to Version 12, including migration to updated servers. Achieved the project's timely completion, ensuring a successful upgrade and system migration.
 
-## Team Lead (May 2010 - Nov 2021)
-### Cades-Studec Technologies India Pvt Ltd, Bengaluru
+### Team Lead (May 2010 - Nov 2021)
+#### Cades-Studec Technologies India Pvt Ltd, Bengaluru
 * With over 11.5 years of extensive experience in Technical Publication Engineering, including more than 5 years in Technical Writing and over 6 years specializing in the proficient management of various Technical Manuals.
 * Foster strong working relationships with cross-functional teams engaged in product development within the company.
 * Convey technical information in a clear, concise, and effective manner to cater to both technical and non-technical audiences through documentation.
 
+# Tools
+| Tool| Rating (* * * * *)|
+--- | --- 
+| Madcap Flare| * *|
+| Github | * *|
+| JIRA| * *|
+| Adobe Acrobat| * * *|
+| Microsoft Office | * * * *|
+| Arbortext Editor (XML)| * * * *|
+| Canva (Graphics)| * * * *|
+| SharePoint| * * * *|
+
 # Education
-## Bachelor of Science (B.Sc.) - 2012
+### Bachelor of Science (B.Sc.) - 2012
 * Annamalai University, Chidambaram
 
-## Aircraft Maintenance Engineering (AME) - 2009
+### Aircraft Maintenance Engineering (AME) - 2009
 * VSM Institute of Aerospace Engineering, Bangalore
 
 # Certification
@@ -92,18 +98,6 @@ PMP - Project Management Certification from PMI based on PMBOK
 * Customer Satisfaction Award
 * Best Project in terms of KPI
 
-# Tools
-| Tool| Rating (* * * * *)|
---- | --- 
-| Madcap Flare| * *|
-| Github | * *|
-| JIRA| * *|
-| Adobe Acrobat| * * *|
-| Microsoft Office | * * * *|
-| Arbortext Editor (XML)| * * * *|
-| Canva (Graphics)| * * * *|
-| SharePoint| * * * *|
-
 # Skills
 | Skill| Rating (* * * * * )|
 --- | --- 
@@ -118,14 +112,3 @@ PMP - Project Management Certification from PMI based on PMBOK
 | Team Builder| * * * *|
 | Communiation| * * * *|
 | People Management| * * * *|
-
-
-## Bird Picture
-![It's a Falcon](https://github.com/GSMahendran/GSMahendran/blob/main/Capture.PNG)
-
-## My Fav Song
-<div align="left">
-	<a href="https://www.youtube.com/watch?v=uvi5_rLsAXk">
-		<img src="https://img.youtube.com/vi/uvi5_rLsAXk/0.jpg" style="width:100%;">
-	</a>
-</div>
